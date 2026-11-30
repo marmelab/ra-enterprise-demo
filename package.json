@@ -79,7 +79,7 @@
         "@types/react": "~18.3.2",
         "@types/react-dom": "~18.3.0",
         "@vitejs/plugin-react": "^5.2.0",
-        "cypress": "^14.5.4",
+        "cypress": "^15.21.2",
         "msw": "^2.10.4",
         "ra-router-tanstack": "^5.15.0",
         "rollup-plugin-visualizer": "^5.14.0",
